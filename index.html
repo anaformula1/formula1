@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+
+*{
+margin: 0;
+padding: 0;
+
+}
+
+.btnnav{
+border-radius: 10%;
+margin-left: 10px;
+height: 30px;
+width: 130px;
+color: blue;
+}
+
+.btnnav:hover{
+    background-color: lightskyblue;
+}
+
+.btnfooter{
+margin-left: 10px;
+height: 50px;
+width: 150px;
+color: rgb(156, 156, 216);
+background-color: rgb(255, 255, 255);
+border: 0px solid blue;
+display: flex;
+justify-content: center;
+align-items: center;
+cursor: pointer;
+text-decoration: black;
+
+}
+
+.btnfooter:hover{
+background-color: rgba(76, 74, 179, 0.774);
+color: rgb(0, 0, 0);
+
+}
+
+a{
+    text-decoration: none;
+}
+
+.card{
+border:  1px rgb(109, 203, 235);
+color: white;
+height: 100%;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+}
+
+/* o @media serve para alterar as propriedades das tags com base no tamnho do dispositivo
+para garantir a responsividade do site, temos que verificar como fica a estilização
+em varios tamnhos de telas diferentes, pode ser que no computador fique ok, porem quando acessado
+pelo celular o site quebre. Nesse caso será necessário aplicar ajustes no tamanho de tela com
+o @media()
+
+*Usamos o !important para forçar a estilização em uma tag, como a tag pode ter id e varias classes
+o html e css precisam saber qual estilo aplicar, forçamos isso usando o !important no final do atributo
+
+
+*/
+
+@media(max-width:750){ 
+button{
+width: 50px!important;
+height: 30px!important;
+}
+}
+
+
+</style>
+
+
+</head>
+<body>
+
+<!--
+Semantica: é a parte linguistica que estuda o significado e sentidos das palavras!
+A partir da versão 5 do HTML , surgiram as tags semanticas que descrevem o significado
+das parte do seu site pana o navegador e outros desenvolvedores entenderem!
+-->
+
+<header style="background-color: lightblue; height: 10vh; display: flex; align-items: center;justify-content: center;"> <!--Cabeçalho da Pagina-->
+<nav style="display: flex; align-items: center;">
+ <img src="https://img.nsctotal.com.br/wp-content/uploads/2026/05/formula-1.jpg" alt="" height="50px " width="50px">
+    <a href=""> <button class="btnnav">Inicio</button></a>
+    <a href=""><button class="btnnav">Sobre nós</button></a>
+    <a href=""><button class="btnnav">Trabalhe Conosco</button></a>
+</nav>
+
+
+
+
+</header>    
+
+<main style="background-color:rgb(130, 210, 236); height: 70vh;"> <!--Conteudo principal, é onde irão as informações do site em si-->
+
+<section style="background-color: rgb(33, 174, 221); height: 40%; display: flex; justify-content: center; align-items: center; flex-direction: column;">  <!-- Section , é uma sessão da pagina aonde voce pode colocar um conteudo
+                                                                       Voce pode separar seu site em varias sessoes -->
+<h1>FORMULA 1</h1>
+<hr>
+<br>
+<p style="color: white;">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facere minima doloribus eos ut voluptatum ab dolor? Aspernatur suscipit corrupti perferendis quis modi dolor, aliquam neque veritatis sed reiciendis repellat animi?</p>
+
+</section>
+
+<section style="background-color: rgb(39, 113, 138); height: 60% ; display: flex;">
+<div style="width: 50%; height: 100%; background-color: rgb(107, 191, 224) ;">
+<div class="card" style="border: 1px solid blue;">
+<h4>Autobot</h4>
+<img src="https://t3.ftcdn.net/jpg/07/15/85/92/360_F_715859287_08bK3K5joFNSbt50Yld3XxG9LhuR2EAZ.jpg" alt="" height="50%" width="20%">
+<p>$ 999999999,99</p>
+</div>
+</div>
+
+<div style="width: 50%;  height: 100%; background-color: rgb(88, 172, 252)">
+    <div  class="card" style="border: 1px solid blue;">
+    <h4>DECEPTCON ?</h4>
+    <img src="https://images.forbesindia.com/blog/wp-content/uploads/media/images/2022/May/img_186221_coindcx3_bg.jpg" alt="" height="50%" width="150px">
+  <p>$: **********************</p>
+    </div>
+</div>
+
+
+</section>
+
+</main>
+
+<footer style="background-color: rgb(156, 213, 231); height: 20vh; display: flex; align-items: center; justify-content: center;"> <!-- Footer , é o rodapé da página -->
+<nav style="display: flex; justify-content: center; align-items: center;">
+ <a href=""> <button class="btnfooter"> <img width="48" height="48" src="https://img.icons8.com/lollipop/48/instagram-new.png" alt="instagram-new"/>Instagram</button></a>
+    <a href=""><button class="btnfooter"><img width="48" height="48" src="https://img.icons8.com/fluency/48/tiktok.png" alt="tiktok"/>TikTok</button></a>
+    <a href=""><button class="btnfooter"><img width="48" height="48" src="https://img.icons8.com/ios-filled/50/twitterx--v1.png" alt="twitterx--v1"/>X</button></a>
+
+</nav>
+
+    
+</footer>
+
+
+</body>
+</html
