@@ -1,63 +1,79 @@
+
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-<style>
+    <title>Loja de Carros</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
 
-*{
-margin: 0;
-padding: 0;
+        .btnav{
+            border-radius: 10%;
+            margin-left: 10px;
+            height: 30px;
+            width: 130px;
+            color: white;
+            background-color: rgb(200, 0, 0);
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+            line-height: 30px;
+        }
 
-}
+        .btnav:hover{
+            background-color: rgb(255, 70, 70);
+        }
 
-.btnnav{
-border-radius: 10%;
-margin-left: 10px;
-height: 30px;
-width: 130px;
-color: blue;
-}
+        .btnfooter{
+            margin-left: 10px;
+            height: 50px;
+            width: 150px;
+            color: white;
+            background-color: rgb(180, 40, 40);
+            border: 2px solid rgb(255, 180, 180);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            text-decoration: none;
+            gap: 8px;
+        }
 
-.btnnav:hover{
-    background-color: lightskyblue;
-}
+        .btnfooter:hover{
+            background-color: rgb(220, 70, 70);
+            color: white;
+        }
 
-.btnfooter{
-margin-left: 10px;
-height: 50px;
-width: 150px;
-color: rgb(156, 156, 216);
-background-color: rgb(255, 255, 255);
-border: 0px solid blue;
-display: flex;
-justify-content: center;
-align-items: center;
-cursor: pointer;
-text-decoration: black;
+        .card{
+            border: 2px solid rgb(180, 0, 0);
+            color: white;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background-color: rgb(255, 220, 220);
+            padding: 15px;
+            border-radius: 12px;
+        }
 
-}
+        .insercao{
+            width: 280px;
+            height: 200px;
+            border: 2px solid rgb(180, 0, 0);
+            border-radius: 10px;
+        }
 
-.btnfooter:hover{
-background-color: rgba(76, 74, 179, 0.774);
-color: rgb(0, 0, 0);
+        .logorede{
+            width: 28px;
+            height: 28px;
+        }
 
-}
-
-a{
-    text-decoration: none;
-}
-
-.card{
-border:  1px rgb(109, 203, 235);
-color: white;
-height: 100%;
-display: flex;
-flex-direction: column;
-align-items: center;
-justify-content: center;
-}
 
 /* o @media serve para alterar as propriedades das tags com base no tamnho do dispositivo
 para garantir a responsividade do site, temos que verificar como fica a estilização
@@ -71,19 +87,14 @@ o html e css precisam saber qual estilo aplicar, forçamos isso usando o !import
 
 */
 
-@media(max-width:750){ 
-button{
-width: 50px!important;
-height: 30px!important;
-}
-}
 
-
-
-
-</style>
-
-
+        @media(max-width: 750px){
+            .button{
+                width: 100px !important;
+                height: 30px !important;
+            }
+        }
+    </style>
 </head>
 <body>
 
@@ -93,63 +104,50 @@ A partir da versão 5 do HTML , surgiram as tags semanticas que descrevem o sign
 das parte do seu site pana o navegador e outros desenvolvedores entenderem!
 -->
 
-<header style="background-color: lightblue; height: 10vh; display: flex; align-items: center;justify-content: center;"> <!--Cabeçalho da Pagina-->
-<nav style="display: flex; align-items: center;">
- <img src="https://img.nsctotal.com.br/wp-content/uploads/2026/05/formula-1.jpg" alt="" height="50px " width="50px">
-    <a href="./index.html"> <button class="btnnav">Inicio</button></a>
-    <a href="./sobre.html"><button class="btnnav">Sobre nós</button></a>
-    <a href="./trabalhe.html"><button class="btnnav">Trabalhe Conosco</button></a>
-</nav>
+    <header style="background-color: rgb(180, 0, 0); height: 10vh; display: flex; align-items: center; justify-content: center;">
+        <img src="https://assets.turbologo.com/blog/pt/2019/10/19133707/ferrari-logo-illustration-958x575.jpg" alt="Logo Loja" height="50" width="70" style="margin-right: 20px;">
+        <a href="index.html" class="btnav">Início</a>
+        <a href="sobre.html" class="btnav">Sobre Nós</a>
+        <a href="trabalhe.html" class="btnav">Trabalhe Conosco</a>
+    </header>
 
-
-
-
-</header>    
-
-<main style="background-color:rgb(130, 210, 236); height: 70vh;"> <!--Conteudo principal, é onde irão as informações do site em si-->
-
-<section style="background-color: rgb(33, 174, 221); height: 40%; display: flex; justify-content: center; align-items: center; flex-direction: column;">  <!-- Section , é uma sessão da pagina aonde voce pode colocar um conteudo
+    <main style="background-color: rgb(220, 60, 60); height: 70vh; display: flex; justify-content: center; align-items: center;"> <!--Conteudo principal, é onde irão as informações do site em si-->
+        <section style="background-color: rgb(255, 110, 110); height: 90%; width: 90%; display: flex; justify-content: space-around; align-items: center; flex-direction: column; border-radius: 15px;"> <!-- Section , é uma sessão da pagina aonde voce pode colocar um conteudo
                                                                        Voce pode separar seu site em varias sessoes -->
-<h1>FORMULA 1</h1>
-<hr>
-<br>
-<p style="color: white;">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facere minima doloribus eos ut voluptatum ab dolor? Aspernatur suscipit corrupti perferendis quis modi dolor, aliquam neque veritatis sed reiciendis repellat animi?</p>
+            
+            <h1 style="color: white; font-size: 30px; margin: 15px 0;">LOJA DE CARROS</h1>
+            <p style="color: white; font-size: 17px; text-align: center; padding: 0 20px;">Encontre o carro dos seus sonhos!</p>
+            
+            <div style="display: flex; gap: 30px; flex-wrap: wrap; justify-content: center; padding: 20px;">
+                <div class="card">
+                    <h2 style="color: rgb(150, 0, 0); margin-bottom: 10px;">Ingresso Premium</h2>
+                    <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/06/d1/7d/bb.jpg" alt="Carro Autobot" class="insercao">
+                    <p style="color: rgb(150, 0, 0); font-size: 20px; font-weight: bold; margin-top: 10px;">$ 2999,99</p>
+                </div>
 
-</section>
+                <div class="card">
+                    <h2 style="color: rgb(150, 0, 0); margin-bottom: 10px;">Ingresso Simples</h2>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2BVpelKvpijZVCzcSmw1iyteFVIprOx8KVA&s" alt="Carro Decepticon" class="insercao">
+                    <p style="color: rgb(150, 0, 0); font-size: 20px; font-weight: bold; margin-top: 10px;">$ 999,99</p>
+                </div>
+            </div>
+        </section>
+    </main>
 
-<section style="background-color: rgb(39, 113, 138); height: 60% ; display: flex;">
-<div style="width: 50%; height: 100%; background-color: rgb(107, 191, 224) ;">
-<div class="card" style="border: 1px solid blue;">
-<h4>Autobot</h4>
-<img class="imgsection" src="https://t3.ftcdn.net/jpg/07/15/85/92/360_F_715859287_08bK3K5joFNSbt50Yld3XxG9LhuR2EAZ.jpg" alt="" height="50%" width="20%">
-<p>$ 999999999,99</p>
-</div>
-</div>
-
-<div style="width: 50%;  height: 100%; background-color: rgb(88, 172, 252)">
-    <div  class="card" style="border: 1px solid blue;">
-    <h4>DECEPTCON ?</h4>
-    <img  class="imgsection"   src="https://images.forbesindia.com/blog/wp-content/uploads/media/images/2022/May/img_186221_coindcx3_bg.jpg" alt="" height="50%" width="150px">
-  <p>$: **********************</p>
-    </div>
-</div>
-
-
-</section>
-
-</main>
-
-<footer style="background-color: rgb(156, 213, 231); height: 20vh; display: flex; align-items: center; justify-content: center;"> <!-- Footer , é o rodapé da página -->
-<nav style="display: flex; justify-content: center; align-items: center;">
- <a href=""> <button class="btnfooter"> <img width="48" height="48" src="https://img.icons8.com/lollipop/48/instagram-new.png" alt="instagram-new"/>Instagram</button></a>
-    <a href=""><button class="btnfooter"><img width="48" height="48" src="https://img.icons8.com/fluency/48/tiktok.png" alt="tiktok"/>TikTok</button></a>
-    <a href=""><button class="btnfooter"><img width="48" height="48" src="https://img.icons8.com/ios-filled/50/twitterx--v1.png" alt="twitterx--v1"/>X</button></a>
-
-</nav>
-
-    
-</footer>
-
+    <footer style="background-color: rgb(150, 0, 0); height: 20vh; display: flex; align-items: center; justify-content: center; gap: 15px;">  <!-- Footer , é o rodapé da página -->
+        <a href="" class="btnfooter">
+            <img src="https://img.magnific.com/vetores-premium/icone-do-instagram-de-logotipo-de-distintivo-moderno_578229-124.jpg?semt=ais_test_b&w=740&q=80" alt="Instagram" class="logorede">
+            Instagram
+        </a>
+        <a href="" class="btnfooter">
+            <img src="https://img.magnific.com/vetores-premium/vector-whatsapp-logotipo-de-midia-social_1093524-447.jpg?semt=ais_test_b&w=740&q=80" alt="WhatsApp" class="logorede">
+            WhatsApp
+        </a>
+        <a href="" class="btnfooter">
+            <img src="data:image/jpeg;base64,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" alt="X" class="logorede">
+            X
+        </a>
+    </footer>
 
 </body>
-</html
+</html>
